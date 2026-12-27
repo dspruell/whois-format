@@ -1,6 +1,6 @@
 [build-system]
-requires = ["setuptools>=61.0"]
-build-backend = "setuptools.build_meta"
+requires = ["hatchling"]
+build-backend = "hatchling.build"
 
 [project]
 name = "whois-format"
@@ -10,6 +10,8 @@ authors = [
 ]
 description = "Whois client wrapper producing a terse, single-line format."
 readme = "README.md"
+license = "ISC"
+requires-python = ">=3.8"
 dependencies = [
     "python-whois >= 0.9.6",
     "tabulate",
@@ -19,7 +21,6 @@ classifiers = [
     "Development Status :: 4 - Beta",
     # "Development Status :: 5 - Production/Stable",
     # "Development Status :: 6 - Mature",
-    "License :: OSI Approved :: ISC License (ISCL)",
     "Programming Language :: Python :: 3",
 ]
 
